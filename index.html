@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="Estilo.css" />
+    <title>CV</title>
+</head>
+<body>
+
+<h1 class="letras">Yendry Guisella Cerda García</h1>
+<p><strong>Teléfono:</strong> 8511 4289</p>
+<p><strong>Correo:</strong> 127once@gmail.com</p>
+
+<h2 class="letras">Información</h2>
+<button class="boton" onclick="mostrar('cualidades')">Cualidades</button>
+<button class="boton" onclick="mostrar('tecnicas')">Habilidades técnicas</button>
+<button class="boton" onclick="mostrar('blandas')">Habilidades blandas</button>
+
+<div id="cualidades" class="seccion">
+    <ul>
+        <li>Proactividad</li>
+        <li>Responsabilidad</li>
+        <li>Honestidad</li>
+        <li>Puntualidad</li>
+        <li>Adaptabilidad</li>
+    </ul>
+
+</div>
+
+<div id="tecnicas" class="seccion">
+    <ul>
+        <li>HTML</li>
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>Java</li>
+        <li>C#</li>
+        <li>Linux básico</li>
+    </ul>
+</div>
+
+<div id="blandas" class="seccion">
+    <p>Persona responsable, con buena capacidad de aprendizaje y resolución de problemas. Acostumbrada a trabajar en equipo en proyectos académicos, con buena comunicación y organización del tiempo para cumplir plazos. Actitud proactiva y disposición para seguir aprendiendo nuevas tecnologías.</p>
+</div>
+
+<h2 class="letras">Mis proyectos</h2>
+<a href="Proyecto1.html">Proyecto 1</a><br>
+<a href="Proyecto2.html">Proyecto 2</a><br>
+<a href="Proyecto3.html">Proyecto 3</a>
+
+<script>
+function mostrar(id) {
+    document.getElementById("cualidades").style.display = "none";
+    document.getElementById("tecnicas").style.display = "none";
+    document.getElementById("blandas").style.display = "none";
+    document.getElementById(id).style.display = "block";
+}
+</script>
+
+</body>
+</html>
